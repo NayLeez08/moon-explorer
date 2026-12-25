@@ -1,3 +1,4 @@
+
 interface ApodData {
   date: string
   title: string
@@ -37,11 +38,6 @@ export default function ApodCard({ apod }: ApodCardProps) {
 
           <h1>{apod.title}</h1>
         </div>
-
-        {/* AUTOR */}
-        {apod.copyright && (
-          <p className='apod-copyright'>📷 {apod.copyright}</p>
-        )}
 
         {/* DESCRIPCIÓN */}
         <div className='apod-description'>
