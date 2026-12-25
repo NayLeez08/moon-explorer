@@ -7,13 +7,15 @@ import ApodCard from '@/components/ApodCard' /* para mostrar la información obt
 import Loading from '@/components/Loading'
 import ErrorMessage from '@/components/ErrorMessage'
 
-/* define qué información esperamos recibir de NASA APOD. */
+/*define qué información esperamos recibir de NASA APOD. */
 interface ApodData {
   date: string
   title: string
   explanation: string
   url: string
-  hdurl?: string /* propiedad opcional */
+  /*hdurl?- propiedad opcional: puede existir y ser un string, 
+  pero tambien puede no existir-muestra el boton de ver imagen en HD */
+  hdurl?: string
   media_type: string
   copyright?: string
 }

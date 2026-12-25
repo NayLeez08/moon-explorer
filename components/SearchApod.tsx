@@ -1,4 +1,4 @@
-'use client' 
+'use client' /*sirve para crear y controlar la interfaz donde el usuario busca imágenes de NASA APOD. */
 
 interface SearchApodProps {
   onSearch: (date: string) => void
